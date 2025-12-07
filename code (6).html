@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peduli Banjir - MA MIDANUTTA'LIM</title>
+    <!-- Font Awesome untuk ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            /* Background dengan efek parallax */
+            background-image: url('banjir.jpg'); /* Ganti dengan gambar nyata */
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            overflow-x: hidden;
+        }
+        /* Overlay untuk kontras teks */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(81, 255, 0, 0.7), rgba(105, 105, 105, 0.5)); /* Gradien biru-abu untuk tema banjir */
+            z-index: -1;
+        }
+        header {
+            background: linear-gradient(135deg, #00c721, #00a11b); /* Gradien biru */
+            color: rgb(251, 255, 0);
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            animation: fadeIn 1s ease-in;
+            position: relative; /* Untuk posisi logo absolut */
+        }
+        .logo-kiri {
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            width: 80px; /* Ukuran logo, sesuaikan */
+            height: auto;
+        }
+        .logo-kanan {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            width: 80px; /* Ukuran logo, sesuaikan */
+            height: auto;
+        }
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s, transform 0.3s;
+        }
+        nav a:hover {
+            color: #ffd700; /* Emas untuk hover */
+            transform: scale(1.1);
+        }
+        section {
+            padding: 30px 20px;
+            max-width: 900px;
+            margin: 30px auto;
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            animation: fadeInUp 1s ease-out;
+        }
+        .gallery {
+            display: flex;
+            overflow: hidden;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .gallery img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            animation: slide 10s infinite;
+        }
+        @keyframes slide {
+            0% { transform: translateX(0); }
+            33% { transform: translateX(-100%); }
+            66% { transform: translateX(-200%); }
+            100% { transform: translateX(0); }
+        }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #1bcf04, #eeca00); /* Gradien merah-oranye untuk tombol */
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+            margin: 10px 0;
+        }
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        .contact {
+            background-color: rgba(240, 248, 255, 0.95);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        footer {
+            background: linear-gradient(135deg, #00ff4c, #a6ff00);
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @media (max-width: 600px) {
+            header { padding: 20px 10px; }
+            .logo-kiri, .logo-kanan { width: 50px; top: 5px; } /* Logo lebih kecil di mobile */
+            section { padding: 20px 10px; margin: 20px 10px; }
+            .gallery img { height: 200px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <!-- Logo kiri atas -->
+        <img src="logo1.png" alt="Logo Yayasan Sekolah" class="logo-kiri">
+        <!-- Logo kanan atas -->
+        <img src="logo3.png" alt="Logo Peduli Banjir" class="logo-kanan">
+        
+        <h1><i class="fas fa-water"></i> Peduli Banjir Sumatera</h1>
+        <p>Kampanye Peduli Banjir oleh Yayasan MA MIDANUTTA'LIM - Bersama Tanggulangi Dampak Banjir Bencana Alam</p>
+        <nav>
+            <a href="#tentang"><i class="fas fa-info-circle"></i> Tentang Kami</a>
+            <a href="#galeri"><i class="fas fa-images"></i> Galeri</a>
+            <a href="#cara"><i class="fas fa-hand-holding-heart"></i> Cara Membantu</a>
+            <a href="#kontak"><i class="fas fa-phone"></i> Kontak</a>
+        </nav>
+    </header>
+
+    <section id="tentang">
+        <h2><i class="fas fa-home"></i> Tentang Kami</h2>
+        <p>Yayasan MA MIDANUTTA'LIM mengadakan kampanye "Peduli Banjir Sumatera" untuk membantu korban banjir,yang mana Kerabat kita saudara kita yang berada di Sumatera dan sekitarnya telah di uji kesabaran dan ketaqwaannya oleh Allah SWT. yang mana banjir ini sering disebabkan oleh curah hujan tinggi, sungai meluap, atau perubahan iklim. Kami fokus pada penggalangan dana untuk bantuan darurat, edukasi tentang pencegahan banjir, dan relawan untuk evakuasi serta pemulihan. Banjir dapat menghancurkan rumah, tanaman, dan kehidupan – mari kita bangun ketahanan bersama!</p>
+        <p><strong>Visi:</strong> Masyarakat dan siswa siswi peduli akan sesama .</p>
+        <p><strong>Misi:</strong> Edukasi pencegahan, donasi cepat, dan aksi pemulihan.</p>
+        <a href="#cara" class="btn">Pelajari Cara Membantu <i class="fas fa-arrow-right"></i></a>
+    </section>
+
+    <section id="galeri">
+        <h2><i class="fas fa-camera"></i> Galeri Bencana Banjir</h2>
+        <p>Lihat dampak banjir untuk meningkatkan kesadaran. Gambar ini menunjukkan pentingnya kesiapsiagaan.</p>
+        <div class="gallery">
+            <img src="foto1.JPEG" alt="Rumah terendam banjir"> <!-- Ganti dengan gambar nyata -->
+            <img src="foto2.JPEG" alt="Evakuasi korban banjir"> <!-- Ganti dengan gambar nyata -->
+            <img src="foto3.JPEG" alt="Pembersihan pasca-banjir"> <!-- Ganti dengan gambar nyata -->
+        </div>
+    </section>
+
+    <section id="cara">
+        <h2><i class="fas fa-tools"></i> Cara Membantu</h2>
+        <ul>
+            <li><i class="fas fa-donate"></i> <strong>Donasi:</strong> Kirimkan bantuan donasi anda dengan menghubungi kita. <a href="#" class="btn">Donasi Sekarang</a></li>
+
+            <li><i class="fas fa-book-open"></i> <strong>Edukasi:</strong> Pelajari dan bagikan tips pencegahan banjir, seperti membuat tanggul atau rencana evakuasi di sekolah Anda.</li>
+            <li><i class="fas fa-share"></i> <strong>Berbagi:</strong> Sebarkan kampanye ini di media sosial untuk meningkatkan kesadaran tentang risiko banjir.</li>
+        </ul>
+    </section>
+
+    <section id="kontak" class="contact">
+        <h2><i class="fas fa-envelope"></i> Kontak Kami</h2>
+        <h3>Yayasan Sekolah MA MIDANUTTA'LIM</h3>
+        <p><i class="fas fa-map-marker-alt"></i> <strong>Alamat:</strong> Jl. Mayangan, Mayangan, Jogoroto, Jombang, Jawa Timur Kode Pos: 61485</p>
+        <p><i class="fab fa-whatsapp"></i> <strong>WhatsApp:</strong> <a href="https://wa.me/+6285707024479" target="_blank">+62 857-0702-4479 (M.Adi Nasrullah S.Pd.)</a></p>
+        <p><i class="fas fa-envelope"></i> <strong>Email:</strong> <a href="mailto:info:mamidanuttalim1@gmail.com">mamidanuttalim1@gmail.com</a></p>
+        <p><i class="fas fa-globe"></i> <strong>Website:</strong> <a href="https://ma.midanuttalim.sch.id/main" target="_blank">www.yayasansekolah.id</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Peduli Banjir - Yayasan MA MIDANUTTA'LIM. Dibuat dengan <i class="fas fa-heart" style="color: red;"></i> untuk membantu.</p>
+    </footer>
+
+    <script>
+        // Smooth scroll dengan efek lebih halus
+        document.querySelectorAll('nav a, .btn').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
